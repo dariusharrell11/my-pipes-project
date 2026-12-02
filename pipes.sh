@@ -1,3 +1,5 @@
+# Modified by Darius Harrell
+# Date: December 2, 2026
 #!/usr/bin/env bash
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
